@@ -1,0 +1,255 @@
+
+html,body{
+    
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.hero-page{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background:  linear-gradient(to right,#666863 ,#4D4E4A,#333431);
+    color: #EEF7D3;
+}
+
+.navbar{
+    margin: 20px auto;
+    
+}
+
+.navbar ul{
+    display: flex;
+    gap: 60px;
+}
+
+.navbar ul li{
+    list-style: none;
+}
+
+.page1{
+    display: flex;
+    
+    
+}
+
+.left-side{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    font-size: 20px;
+    
+    
+}
+
+.left-side h2{
+   margin-left: 80px;
+   font-size: 40px;
+    
+}
+
+.left-side p{
+    margin-left: 80px;
+}
+
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    margin: 40px auto;
+    
+}
+
+.buttons button{
+    
+    margin-left: 20px;
+  padding: 10px 35px;
+  border: none;
+  border-radius: 10px;
+  font-size: 20px;
+   
+}
+
+.btn{
+    background-color: #A6C2D8;
+
+}
+
+.right-page{
+    display: flex;
+    flex-wrap: wrap;
+    width: 50%;
+   
+}
+
+.image {
+    display: flex;
+    padding: 3px 5px;
+    
+    
+}
+
+.image img{
+    border-radius: 10px;
+    max-width: 200px;
+    max-height: 270px;
+    margin-left: 50px;
+    filter: brightness(70%);
+}
+
+.animate__backInUp{
+    animation-delay: 1s;
+}
+
+.gallery{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 30px
+     
+}
+
+.header{
+    margin: 0 auto;
+}
+.pets{
+    display: flex;
+     flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+.card{
+    max-width: 300px;
+    max-height: 300px;
+    border: 1px solid black;
+    margin: 0 auto;
+    padding: 10px 5px 0 10px;
+    border-radius: 10px;
+    box-shadow: 1px 2px 3px #4D4E4A;
+   
+}
+
+.card:hover{
+    transform: translate(2px);
+    box-shadow: 1px 3px 10px #475e02;
+}
+
+.card img{
+    max-width: 100px;
+    max-height: 100px;
+    border-radius: 10px;
+}
+
+.about-us{
+    width: 100%;
+    display: flex;
+    margin-top: 70px;
+}
+
+.about-image img{
+    max-width: 500px;
+    margin-left: 60px;
+    border-radius: 10px;
+
+}
+
+.about-us-text {
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+  
+}
+
+.adopt{
+    width: 100%;
+    display: flex;
+    margin-top: 40px;
+    
+}
+
+
+form{
+    margin: 0 auto;
+    width: 40%;
+    
+
+}
+
+input{
+    margin-bottom: 10px;
+}
+
+input:focus{
+    outline:  2px solid blue;
+}
+
+fieldset{
+    width: 100%;
+    padding: 20px 50px 20px 10px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 1px 2px 1px black;
+    border: none;
+    margin-top: 5px;
+}
+textarea{
+    resize: both;
+    
+}
+
+textarea:focus{
+    outline:  2px solid blue;
+}
+
+label{
+    margin-bottom: 10px;
+}
+
+
+.footer{
+    display: flex;
+    background-color: #475e02;
+    padding: 30px;
+    margin-top: 20px;
+     justify-content: center;
+     align-items: center;
+     gap: 30px;
+    
+}
+
+.social p{
+    color: white;
+}
+.fa-brands{
+    margin-left: 10px;
+   
+}
+
+.submit{
+    padding: 5px 10px 5px 10px;
+    margin-left: 100px;
+    margin-top: 20px;
+    transition: ease-in 1s;
+}
+
+.submit:hover{
+    transform: scale(1px);
+    background-color: #475e02;
+    color: white;
+}
